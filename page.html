@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Day — Saturday 5 December 2026</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1024px; height:1024px; overflow:hidden; }
+  body { background:#e8e0cd; font-family:"DejaVu Sans", Arial, sans-serif; color:#1c1a16; }
+  .page { width:1024px; height:1024px; padding:9px 14px 7px; background:#f8f3e6;
+          display:flex; flex-direction:column; gap:4px; }
+  .serif { font-family:Georgia, "DejaVu Serif", serif; }
+
+  /* masthead */
+  .masthead { display:flex; align-items:stretch; justify-content:space-between; flex:none;
+              border-bottom:3px double #1c1a16; padding-bottom:4px; }
+  .mast-title { font-size:34px; font-weight:700; letter-spacing:.5px; line-height:.95; }
+  .mast-sub { font-size:11px; letter-spacing:2px; margin-top:2px; color:#3d382c; }
+  .mast-right { text-align:right; display:flex; flex-direction:column; justify-content:center; gap:3px; }
+  .badge { display:inline-block; background:#b91c1c; color:#fff; font-weight:700;
+           font-size:14px; letter-spacing:1px; padding:3px 10px; border-radius:2px; }
+  .mast-note { font-size:9.5px; color:#3d382c; letter-spacing:.6px; }
+
+  /* ticker */
+  .ticker { background:#b91c1c; color:#fff; font-size:10.5px; font-weight:700; flex:none;
+            padding:5px 8px; letter-spacing:.2px; white-space:nowrap; overflow:hidden; line-height:1.45; }
+  .ticker .dot { color:#fca5a5; margin:0 7px; }
+
+  /* numbers strip */
+  .numbers { display:flex; justify-content:space-between; font-size:10px; flex:none;
+             border-top:1px solid #1c1a16; border-bottom:1px solid #1c1a16; padding:3px 2px; }
+  .numbers b { font-size:11.5px; }
+
+  /* features */
+  .features { display:grid; grid-template-columns:1fr 1fr 1fr; gap:7px; flex:none; }
+  .feat { background:#fffdf6; border:1.5px solid #1c1a16; padding:5px 7px 6px;
+          display:flex; flex-direction:column; }
+  .feat svg { width:100%; height:56px; display:block; border:1px solid #d8cfb4; }
+  .meta { display:flex; gap:5px; align-items:center; margin:4px 0 2px; font-size:8.8px;
+          letter-spacing:.5px; color:#5b5648; }
+  .tag { font-weight:700; padding:1px 5px; border-radius:2px; color:#fff; font-size:8.3px; }
+  .tag.conf { background:#166534; } .tag.claim { background:#b45309; } .tag.rep { background:#6d28d9; }
+  .feat h2 { font-size:15px; line-height:1.12; margin-bottom:3px; }
+  .feat p { font-size:9.6px; line-height:1.28; }
+  .why { margin-top:auto; background:#f3ead2; border-left:3px solid #b91c1c;
+         padding:3px 6px; font-size:9.3px; line-height:1.28; }
+  .why b { color:#b91c1c; letter-spacing:.5px; }
+
+  /* grid */
+  .grid { display:grid; grid-template-columns:repeat(5,1fr); gap:6px; flex:none; }
+  .cell { background:#fffdf6; border:1px solid #1c1a16; padding:4px 6px 5px;
+          display:flex; flex-direction:column; }
+  .cell svg { width:100%; height:32px; display:block; border:1px solid #e2d9bf; }
+  .cell h3 { font-size:10.5px; line-height:1.14; margin:3px 0 1px; }
+  .cell .cmeta { font-size:8px; color:#5b5648; letter-spacing:.3px; line-height:1.32; }
+  .cell p { font-size:8.5px; line-height:1.26; margin-top:2px; }
+  .cell.textonly { background:#efe7d0; }
+  .cell.textonly h3 { font-size:12.5px; }
+
+  /* bottom band */
+  .bottom { display:grid; grid-template-columns:1.55fr 1.15fr 1.05fr; gap:7px; flex:1; min-height:0; }
+  .panel { background:#fffdf6; border:1.5px solid #1c1a16; padding:5px 7px 4px; overflow:hidden; }
+  .panel h4 { font-size:11px; letter-spacing:1.1px; border-bottom:2px solid #b91c1c;
+              padding-bottom:2px; margin-bottom:3px; }
+  .also { columns:2; column-gap:12px; }
+  .also div { font-size:7.7px; line-height:1.2; margin-bottom:1.8px; break-inside:avoid; }
+  .also .src { color:#5b5648; }
+  .also .rt { font-weight:700; color:#b91c1c; font-size:8px; letter-spacing:.4px; }
+  .datecheck div { font-size:8.3px; line-height:1.3; margin-bottom:2px; }
+  .datecheck b { color:#b91c1c; }
+
+  /* timeline */
+  .timeline { background:#1e3a5f; color:#eef2f7; padding:4px 8px 5px; flex:none; }
+  .timeline h4 { font-size:10px; letter-spacing:1.5px; color:#fbbf24; margin-bottom:2px; }
+  .tl-row { display:flex; justify-content:space-between; gap:6px; }
+  .tl { flex:1; border-top:2px solid #fbbf24; padding-top:2px; }
+  .tl .t { font-weight:700; font-size:10.5px; color:#fbbf24; }
+  .tl .e { font-size:8px; line-height:1.24; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- masthead -->
+  <div class="masthead">
+    <div>
+      <div class="mast-title serif">THE WORLD IN ONE DAY</div>
+      <div class="mast-sub">SATURDAY 5 DECEMBER 2026 &middot; ONE PAGE, ONE DAY, THE WHOLE PLANET</div>
+    </div>
+    <div class="mast-right">
+      <span class="badge">30 DATED STORIES</span>
+      <div class="mast-note">10 REGIONS &middot; ALL TIMES UTC &middot; SOURCES ON EVERY STORY</div>
+    </div>
+  </div>
+
+  <!-- ticker -->
+  <div class="ticker">RUSSIAN STRIKES KILL 12 IN UKRAINE<span class="dot">&#9670;</span>REKO DIQ SIEGE ENDS: 8 HOSTAGES DEAD<span class="dot">&#9670;</span>CHINA SAMPLES A TINY ASTEROID<span class="dot">&#9670;</span>GAMBIA VOTES WITH MARBLES</div>
+
+  <!-- numbers -->
+  <div class="numbers">
+    <span>EUROPE <b>4</b></span><span>MIDDLE EAST &amp; GULF <b>4</b></span><span>EAST ASIA <b>4</b></span><span>AFRICA <b>4</b></span><span>NORTH AMERICA <b>4</b></span><span>SE ASIA <b>3</b></span><span>SOUTH ASIA <b>3</b></span><span>LATIN AMERICA <b>2</b></span><span>OCEANIA <b>1</b></span><span>GLOBAL/TECH <b>1</b></span>
+  </div>
+
+  <!-- features -->
+  <div class="features">
+    <div class="feat">
+      <svg viewBox="0 0 320 104" preserveAspectRatio="none">
+        <rect width="320" height="104" fill="#1b2a4a"/>
+        <circle cx="282" cy="18" r="9" fill="#e8e4c9"/>
+        <path d="M0 78 L320 78 L320 104 L0 104 Z" fill="#2e5f7a"/>
+        <path d="M0 84 Q40 80 80 84 T160 84 T240 84 T320 84" stroke="#7fb3cc" fill="none" stroke-width="2"/>
+        <rect x="118" y="52" width="84" height="28" fill="#8a8f98"/>
+        <path d="M126 80 v-20 M146 80 v-20 M166 80 v-20 M186 80 v-20" stroke="#5c6068" stroke-width="4"/>
+        <rect x="112" y="46" width="96" height="7" fill="#6d7178"/>
+        <path d="M30 12 L120 44 M58 6 L150 40 M210 8 L196 40" stroke="#fbbf24" stroke-width="2"/>
+        <path d="M120 44 l-6 -2 3 6 M150 40 l-6 -1 4 5" stroke="#fde68a" stroke-width="2" fill="none"/>
+        <circle cx="120" cy="44" r="4" fill="#fde68a"/><circle cx="150" cy="40" r="3" fill="#fde68a"/>
+        <path d="M262 30 L206 52" stroke="#f87171" stroke-width="2.5"/>
+        <circle cx="206" cy="52" r="5" fill="#fca5a5"/>
+        <rect x="20" y="62" width="16" height="16" fill="#3f4a63"/><rect x="40" y="58" width="12" height="20" fill="#3f4a63"/>
+        <rect x="272" y="60" width="14" height="18" fill="#3f4a63"/>
+      </svg>
+      <div class="meta"><span class="tag conf">CONFIRMED</span><span>EUROPE &middot; OVERNIGHT&ndash;09:59 UTC &middot; REUTERS</span></div>
+      <h2 class="serif">Russian strikes kill 12 across Ukraine; Kaniv dam targeted</h2>
+      <p>Ukraine downed all 25 cruise missiles and most of 123 drones, but ballistic missiles hit Kyiv and the Kaniv dam on the Dnipro, closing it to traffic. Deaths in Kyiv, Kharkiv, Zaporizhzhia, Balabyne, Rivne, Izium.</p>
+      <div class="why"><b>WHY IT MATTERS</b> &mdash; Russia is again hitting the Dnipro dams and Kyiv with ballistic missiles Ukraine cannot intercept, killing civilians across five regions in one night.</div>
+    </div>
+
+    <div class="feat">
+      <svg viewBox="0 0 320 104" preserveAspectRatio="none">
+        <rect width="320" height="104" fill="#f2c98a"/>
+        <circle cx="46" cy="80" r="17" fill="#f59e0b"/>
+        <path d="M0 62 L70 30 L130 58 L190 26 L260 56 L320 34 L320 104 L0 104 Z" fill="#9a7b55"/>
+        <path d="M0 78 L320 70 L320 104 L0 104 Z" fill="#7c6244"/>
+        <rect x="196" y="58" width="26" height="12" fill="#e5e0d0"/><path d="M194 58 L209 50 L224 58 Z" fill="#b91c1c"/>
+        <rect x="232" y="60" width="20" height="10" fill="#e5e0d0"/><path d="M230 60 L242 53 L254 60 Z" fill="#374151"/>
+        <path d="M10 92 Q120 84 310 88" stroke="#4b3a26" stroke-width="5" fill="none"/>
+        <g fill="#1f2937"><rect x="60" y="82" width="20" height="7"/><rect x="96" y="80" width="20" height="7"/><rect x="132" y="79" width="20" height="7"/></g>
+        <g fill="#111827"><circle cx="66" cy="91" r="3"/><circle cx="76" cy="91" r="3"/><circle cx="102" cy="89" r="3"/><circle cx="112" cy="89" r="3"/><circle cx="138" cy="88" r="3"/><circle cx="148" cy="88" r="3"/></g>
+        <path d="M286 44 q4 -10 0 -18 M296 46 q5 -12 1 -22" stroke="#6b7280" stroke-width="3" fill="none"/>
+      </svg>
+      <div class="meta"><span class="tag conf">CONFIRMED</span><span>SOUTH ASIA &middot; RESCUE ENDED SAT NIGHT &middot; AP</span></div>
+      <h2 class="serif">Reko Diq mine siege ends: 8 hostages killed, 7 gunmen dead</h2>
+      <p>Pakistan's rescue at the Balochistan copper-gold camp ended Saturday night: 8 hostages dead (1 Australian, 2 South Africans, 5 Pakistanis), 7 attackers killed, 14 injured, 1,000+ evacuated; Barrick suspended operations. BLF claimed it; Pakistan blamed India &mdash; "baseless propaganda", Delhi replied.</p>
+      <div class="why"><b>WHY IT MATTERS</b> &mdash; Separatists seized one of the world's largest copper-gold projects and killed foreign workers, halting Barrick's flagship Pakistan investment.</div>
+    </div>
+
+    <div class="feat">
+      <svg viewBox="0 0 320 104" preserveAspectRatio="none">
+        <rect width="320" height="104" fill="#7dd3fc"/>
+        <path d="M0 76 L320 76 L320 104 L0 104 Z" fill="#0369a1"/>
+        <path d="M0 82 Q40 78 80 82 T160 82 T240 82 T320 82" stroke="#bae6fd" fill="none" stroke-width="2"/>
+        <path d="M196 22 L248 30 L232 38 L204 34 Z" fill="#334155"/>
+        <path d="M232 38 L244 46 L228 44 Z" fill="#1e293b"/>
+        <path d="M196 22 l-10 -6 4 10" fill="#475569"/>
+        <path d="M168 44 q14 -12 28 0 q-14 6 -28 0" fill="#f8fafc"/>
+        <path d="M176 46 L184 60 M190 46 L184 60" stroke="#334155" stroke-width="1.6"/>
+        <circle cx="184" cy="63" r="3.4" fill="#f59e0b"/>
+        <path d="M96 84 L150 84 L142 94 L104 94 Z" fill="#f1f5f9"/>
+        <rect x="118" y="76" width="14" height="8" fill="#0ea5e9"/>
+        <path d="M184 66 Q160 78 146 84" stroke="#f8fafc" stroke-width="1.6" fill="none" stroke-dasharray="3 3"/>
+        <text x="10" y="20" font-size="10" fill="#0c4a6e" font-weight="bold">STRAIT OF HORMUZ</text>
+      </svg>
+      <div class="meta"><span class="tag claim">CLAIM</span><span>MIDDLE EAST &amp; GULF &middot; SAT &middot; REUTERS / CENTCOM</span></div>
+      <h2 class="serif">Iran flips its story on the downed US F-16 near Hormuz</h2>
+      <p>Iran's Mehr agency retracted its air-defence shootdown claim as inaccurate. Tehran's military HQ now says another US F-16 downed the jet by misidentification &mdash; no evidence offered. CENTCOM: cause under investigation. The pilot ejected Friday and was rescued by an unmanned boat.</p>
+      <div class="why"><b>WHY IT MATTERS</b> &mdash; In the unresolved US&ndash;Iran war, the cause of a US jet loss near Hormuz is now a propaganda contest with no evidence either way.</div>
+    </div>
+  </div>
+
+  <!-- grid: 10 scene cells -->
+  <div class="grid">
+    <div class="cell">
+      <svg viewBox="0 0 190 58" preserveAspectRatio="none">
+        <rect width="190" height="58" fill="#0b1026"/>
+        <g fill="#e2e8f0"><circle cx="14" cy="10" r="1.4"/><circle cx="60" cy="6" r="1.2"/><circle cx="150" cy="12" r="1.4"/><circle cx="178" cy="6" r="1.1"/><circle cx="100" cy="16" r="1"/></g>
+        <path d="M118 22 q14 -8 22 3 q6 10 -4 17 q-12 7 -20 -3 q-6 -9 2 -17" fill="#a8a29e"/>
+        <circle cx="130" cy="30" r="3" fill="#78716c"/><circle cx="138" cy="36" r="2" fill="#78716c"/>
+        <path d="M112 16 q10 -8 24 -2 M110 44 q12 8 26 2" stroke="#64748b" stroke-width="1.6" fill="none"/>
+        <rect x="34" y="20" width="30" height="12" fill="#cbd5e1"/>
+        <path d="M64 26 L104 30" stroke="#f59e0b" stroke-width="3"/>
+        <rect x="26" y="14" width="10" height="24" fill="#2563eb"/>
+        <path d="M40 32 l-6 8 M56 32 l4 8" stroke="#94a3b8" stroke-width="2"/>
+      </svg>
+      <h3 class="serif">China's Tianwen-2 samples asteroid Kamo&#699;oalewa</h3>
+      <div class="cmeta">EAST ASIA &middot; 03:59 UTC &middot; CNSA / SPACENEWS &middot; <b>CONFIRMED</b></div>
+      <p>Touch-and-go sampling from a 30 m hover, matching the rock's 27.9-minute spin. Smallest body ever sampled.</p>
+    </div>
+
+    <div class="cell">
+      <svg viewBox="0 0 190 58" preserveAspectRatio="none">
+        <rect width="190" height="58" fill="#bae6fd"/>
+        <path d="M0 44 L190 40 L190 58 L0 58 Z" fill="#78716c"/>
+        <path d="M0 50 L190 46" stroke="#f8fafc" stroke-width="2" stroke-dasharray="8 6"/>
+        <g fill="#1f2937"><rect x="34" y="36" width="24" height="9"/><rect x="70" y="35" width="24" height="9"/><rect x="106" y="34" width="24" height="9"/></g>
+        <g fill="#111827"><circle cx="41" cy="46" r="3"/><circle cx="52" cy="46" r="3"/><circle cx="77" cy="45" r="3"/><circle cx="88" cy="45" r="3"/><circle cx="113" cy="44" r="3"/><circle cx="124" cy="44" r="3"/></g>
+        <rect x="158" y="16" width="10" height="26" fill="#f8fafc"/><path d="M156 16 L163 8 L170 16 Z" fill="#b45309"/>
+        <g fill="#44403c"><circle cx="16" cy="40" r="2.4"/><circle cx="24" cy="41" r="2.4"/><circle cx="146" cy="38" r="2.4"/><circle cx="152" cy="39" r="2.4"/></g>
+        <circle cx="60" cy="28" r="2" fill="#57534e"/><circle cx="98" cy="26" r="2" fill="#57534e"/>
+      </svg>
+      <h3 class="serif">Machado convoy pelted with stones in Venezuela</h3>
+      <div class="cmeta">LATIN AMERICA &middot; SAT &middot; REUTERS &middot; <b>CONFIRMED</b></div>
+      <p>Stones and bottles hit Mar&iacute;a Corina Machado's convoy leaving Lara state for the Coromoto shrine. No injuries.</p>
+    </div>
+
+    <div class="cell">
+      <svg viewBox="0 0 190 58" preserveAspectRatio="none">
+        <rect width="190" height="58" fill="#7dd3fc"/>
+        <path d="M0 42 L190 42 L190 58 L0 58 Z" fill="#0369a1"/>
+        <path d="M8 42 L66 42 L58 50 L16 50 Z" fill="#f8fafc"/><rect x="24" y="34" width="20" height="8" fill="#e2e8f0"/><rect x="30" y="28" width="4" height="7" fill="#64748b"/>
+        <path d="M120 42 L182 42 L174 50 L128 50 Z" fill="#dc2626"/><rect x="140" y="34" width="20" height="8" fill="#fca5a5"/><rect x="147" y="28" width="4" height="7" fill="#7f1d1d"/>
+        <path d="M128 36 Q96 18 62 34" stroke="#e0f2fe" stroke-width="4" fill="none"/>
+        <g fill="#e0f2fe"><circle cx="84" cy="28" r="2"/><circle cx="72" cy="31" r="2"/><circle cx="96" cy="24" r="2"/></g>
+        <text x="14" y="12" font-size="8" fill="#0c4a6e" font-weight="bold">PCG</text>
+        <text x="140" y="12" font-size="8" fill="#7f1d1d" font-weight="bold">CCG-4304</text>
+      </svg>
+      <h3 class="serif">China Coast Guard water-cannons Philippine vessel</h3>
+      <div class="cmeta">SE ASIA &middot; SAT &middot; PNA / REUTERS &middot; <b>CONFIRMED</b></div>
+      <p>CCG-4304 water-cannoned BRP Teresa Magbanua twice, crossed its bow 11 times in under two hours. Crew safe.</p>
+    </div>
+
+    <div class="cell">
+      <svg viewBox="0 0 190 58" preserveAspectRatio="none">
+        <rect width="190" height="58" fill="#fef3c7"/>
+        <rect x="70" y="22" width="52" height="30" rx="4" fill="#166534"/>
+        <ellipse cx="96" cy="22" rx="26" ry="5" fill="#14532d"/>
+        <circle cx="96" cy="22" r="3" fill="#052e16"/>
+        <path d="M96 4 q10 6 6 14" stroke="#b45309" stroke-width="5" fill="none"/>
+        <circle cx="102" cy="16" r="4" fill="#f59e0b"/>
+        <g fill="#44403c"><circle cx="24" cy="34" r="3"/><circle cx="36" cy="36" r="3"/><circle cx="150" cy="34" r="3"/><circle cx="162" cy="36" r="3"/></g>
+        <path d="M14 52 L176 52" stroke="#a16207" stroke-width="2"/>
+        <text x="8" y="12" font-size="8" fill="#713f12" font-weight="bold">1,773 POLLING STATIONS</text>
+      </svg>
+      <h3 class="serif">Gambia votes with marbles</h3>
+      <div class="cmeta">AFRICA &middot; POLLS CLOSED 17:00 UTC &middot; AP &middot; <b>CONFIRMED</b></div>
+      <p>Voters dropped marbles into drums: 1,146,474 registered, Barrow seeking a third term. Results expected Sunday.</p>
+    </div>
+
+    <div class="cell">
+      <svg viewBox="0 0 190 58" preserveAspectRatio="none">
+        <rect width="190" height="58" fill="#334155"/>
+        <path d="M0 58 L0 20 Q95 -6 190 20 L190 58 Z" fill="#475569"/>
+        <path d="M52 58 L52 34 Q95 14 138 34 L138 58 Z" fill="#0f172a"/>
+        <path d="M70 30 q6 -12 2 -22 M96 26 q8 -14 3 -26 M120 30 q6 -12 2 -20" stroke="#94a3b8" stroke-width="4" fill="none"/>
+        <g fill="#dc2626"><rect x="12" y="42" width="22" height="9"/><rect x="156" y="42" width="22" height="9"/></g>
+        <g fill="#111827"><circle cx="18" cy="52" r="3"/><circle cx="28" cy="52" r="3"/><circle cx="162" cy="52" r="3"/><circle cx="172" cy="52" r="3"/></g>
+        <path d="M60 44 q10 -4 20 0" stroke="#f97316" stroke-width="3" fill="none"/>
+      </svg>
+      <h3 class="serif">Fujian tunnel fire toll confirmed at 26</h3>
+      <div class="cmeta">EAST ASIA &middot; TOLL CONFIRMED SAT &middot; CCTV / REUTERS &middot; <b>CONFIRMED</b></div>
+      <p>China confirmed 26 dead in the Jikeng Tunnel truck fire; 10 injured, 5 detained, State Council probe opened.</p>
+    </div>
+
+    <div class="cell">
+      <svg viewBox="0 0 190 58" preserveAspectRatio="none">
+        <rect width="190" height="58" fill="#fde68a"/>
+        <path d="M0 44 L190 44 L190 58 L0 58 Z" fill="#92400e"/>
+        <g><path d="M10 44 L26 32 L42 44 Z" fill="#1c1917"/><rect x="14" y="44" width="24" height="6" fill="#292524"/></g>
+        <g><path d="M52 44 L68 32 L84 44 Z" fill="#44403c"/><rect x="56" y="44" width="24" height="6" fill="#57534e"/></g>
+        <g><path d="M96 44 L112 32 L128 44 Z" fill="#1c1917"/><rect x="100" y="44" width="24" height="6" fill="#292524"/></g>
+        <g><path d="M140 44 L156 32 L172 44 Z" fill="#44403c"/><rect x="144" y="44" width="24" height="6" fill="#57534e"/></g>
+        <path d="M26 30 q3 -8 0 -14 M112 30 q3 -8 0 -14 M156 30 q3 -8 0 -14" stroke="#78716c" stroke-width="3" fill="none"/>
+        <path d="M64 26 l4 -8 4 8 M66 22 h4" stroke="#f8fafc" stroke-width="2" fill="none"/>
+      </svg>
+      <h3 class="serif">Nigeria Plateau toll rises to 62</h3>
+      <div class="cmeta">AFRICA &middot; SAT &middot; REUTERS &middot; ATTACKS <b>CONFIRMED</b>, TOLL <b>CLAIM</b></div>
+      <p>A Berom youth group raised the toll to 62; Reuters reported at least 30, the state confirming deaths.</p>
+    </div>
+
+    <div class="cell">
+      <svg viewBox="0 0 190 58" preserveAspectRatio="none">
+        <rect width="190" height="58" fill="#312e81"/>
+        <path d="M0 50 L190 50 L190 58 L0 58 Z" fill="#1e1b4b"/>
+        <path d="M88 6 L98 6 L98 34 L88 34 Z" fill="#f8fafc"/>
+        <path d="M88 6 Q93 -2 98 6 Z" fill="#e2e8f0"/>
+        <path d="M88 34 L82 42 L88 40 M98 34 L104 42 L98 40" fill="#cbd5e1"/>
+        <path d="M89 40 Q93 56 97 40 Q93 46 89 40" fill="#f97316"/>
+        <path d="M70 50 q10 -8 20 -4 M100 46 q12 -6 22 0" stroke="#a5b4fc" stroke-width="3" fill="none"/>
+        <g fill="#e0e7ff"><circle cx="20" cy="10" r="1.3"/><circle cx="160" cy="8" r="1.3"/><circle cx="140" cy="18" r="1.1"/></g>
+        <rect x="150" y="44" width="30" height="5" fill="#475569"/>
+      </svg>
+      <h3 class="serif">SpaceX launches NRO spy satellites</h3>
+      <div class="cmeta">NORTH AMERICA &middot; LIFTOFF 21:00 UTC &middot; SPACEFLIGHT NOW &middot; <b>CONFIRMED</b></div>
+      <p>Falcon 9 lifted the NROL-132 intelligence batch from Vandenberg; booster landed on a droneship 8.5 minutes later.</p>
+    </div>
+
+    <div class="cell">
+      <svg viewBox="0 0 190 58" preserveAspectRatio="none">
+        <rect width="190" height="58" fill="#0f172a"/>
+        <g stroke="#f8fafc" stroke-width="2"><path d="M24 6 v16 M166 6 v16"/></g>
+        <g fill="#fef9c3"><circle cx="24" cy="6" r="4"/><circle cx="166" cy="6" r="4"/></g>
+        <path d="M0 48 L190 48 L190 58 L0 58 Z" fill="#1f2937"/>
+        <path d="M0 48 L190 48" stroke="#f8fafc" stroke-width="2" stroke-dasharray="10 7"/>
+        <path d="M40 44 L70 36 L118 36 L140 42 L146 46 L44 46 Z" fill="#dc2626"/>
+        <path d="M84 36 q8 -7 20 0" fill="#111827"/>
+        <path d="M140 42 l14 -6 2 6 Z" fill="#7f1d1d"/>
+        <g fill="#030712"><circle cx="58" cy="47" r="5"/><circle cx="126" cy="47" r="5"/></g>
+        <g fill="#e5e7eb"><circle cx="58" cy="47" r="2"/><circle cx="126" cy="47" r="2"/></g>
+        <text x="70" y="16" font-size="10" fill="#fbbf24" font-weight="bold">1:23.956</text>
+      </svg>
+      <h3 class="serif">Hadjar takes first F1 pole in Abu Dhabi</h3>
+      <div class="cmeta">MIDDLE EAST &amp; GULF (SPORT) &middot; QUALIFYING SAT &middot; REUTERS / F1 &middot; <b>CONFIRMED</b></div>
+      <p>Isack Hadjar (Red Bull) topped every session for his maiden pole, 1:23.956. Finale runs Sunday.</p>
+    </div>
+
+    <div class="cell">
+      <svg viewBox="0 0 190 58" preserveAspectRatio="none">
+        <rect width="190" height="58" fill="#0284c7"/>
+        <g stroke="#e0f2fe" stroke-width="1.6"><path d="M0 16 H190 M0 30 H190 M0 44 H190"/></g>
+        <g stroke="#fbbf24" stroke-width="2"><path d="M30 8 v42 M160 8 v42"/></g>
+        <path d="M78 24 q16 -10 30 0 q-16 6 -30 0" fill="#f8fafc"/>
+        <path d="M104 22 q10 -8 18 -2" stroke="#f8fafc" stroke-width="3" fill="none"/>
+        <circle cx="74" cy="24" r="4" fill="#f59e0b"/>
+        <path d="M70 30 q20 8 44 0" stroke="#bae6fd" stroke-width="2.4" fill="none"/>
+        <rect x="118" y="6" width="64" height="16" fill="#0c4a6e"/>
+        <text x="122" y="18" font-size="9.5" fill="#fbbf24" font-weight="bold">WR 3:52.23</text>
+      </svg>
+      <h3 class="serif">Beijing pool: two world records in a day</h3>
+      <div class="cmeta">EAST ASIA (SPORT) &middot; SAT &middot; REUTERS / WORLD AQUATICS &middot; <b>CONFIRMED</b></div>
+      <p><b>Marchand</b>: 400m medley WR 3:52.23. <b>Douglass</b>: 50m freestyle WR twice &mdash; 22.69 heats, 22.65 semifinals.</p>
+    </div>
+
+    <div class="cell">
+      <svg viewBox="0 0 190 58" preserveAspectRatio="none">
+        <rect width="190" height="58" fill="#fed7aa"/>
+        <circle cx="166" cy="12" r="9" fill="#f97316"/>
+        <path d="M0 40 Q60 30 110 38 T190 36 L190 58 L0 58 Z" fill="#a16207"/>
+        <path d="M20 44 q6 -14 0 -24 M34 45 q8 -16 2 -28" stroke="#78716c" stroke-width="4" fill="none"/>
+        <rect x="76" y="14" width="38" height="30" fill="#f8fafc" stroke="#44403c"/>
+        <path d="M80 38 A15 15 0 0 1 110 38" stroke="#dc2626" stroke-width="4" fill="none"/>
+        <path d="M95 38 L104 27" stroke="#111827" stroke-width="2.4"/>
+        <text x="82" y="24" font-size="7.5" fill="#b91c1c" font-weight="bold">HIGH</text>
+        <rect x="93" y="44" width="4" height="10" fill="#44403c"/>
+      </svg>
+      <h3 class="serif">Australia's southeast faces bushfire risk in heatwave</h3>
+      <div class="cmeta">OCEANIA &middot; SAT &middot; REUTERS &middot; <b>CONFIRMED</b></div>
+      <p>High fire danger on day two of a heatwave: western NSW in the high 30s&deg;C, Sydney rated "high".</p>
+    </div>
+  </div>
+
+  <!-- bottom band -->
+  <div class="bottom">
+    <div class="panel">
+      <h4>ALSO ON SATURDAY &mdash; 16 MORE DATED STORIES</h4>
+      <div style="background:#1c1a16;color:#f8f3e6;padding:4px 7px;margin-bottom:3px;">
+        <div style="font-size:10px;font-weight:700;">Nidal Hasan executed by firing squad</div>
+        <div style="font-size:8.3px;line-height:1.28;">First US military execution since 1961. Pronounced dead 19:17 UTC, Fort Hood; Supreme Court rejected a second stay under an hour earlier. <span style="color:#d6cfae;">NORTH AMERICA &middot; US ARMY / AP &middot; CONFIRMED</span></div>
+      </div>
+      <div class="also">
+        <div><span class="rt">GLOBAL</span> <b>MI6 chief warns of AI peril at Doha</b> &mdash; Metreweli cited "potentially catastrophic" AI risks; proposed hotlines with China. <span class="src">(Reuters, CONFIRMED)</span></div>
+        <div><span class="rt">M. EAST</span> <b>Doha diplomacy deadlocks</b> &mdash; Qatar's PM: US&ndash;Iran mediation stalemated; Lavrov: Ukraine in NATO "intolerable". <span class="src">(QNA, CONFIRMED)</span></div>
+        <div><span class="rt">M. EAST</span> <b>Houthi missile toward Riyadh intercepted</b> &mdash; coalition destroyed one early Saturday; a second hit Farasan port. <span class="src">(Reuters, CONFIRMED)</span></div>
+        <div><span class="rt">N. AMERICA</span> <b>Waltz named White House press secretary</b> &mdash; UN Ambassador Mike Waltz takes the job Jan 1, 2027. <span class="src">(AP 05:33 UTC, CONFIRMED)</span></div>
+        <div><span class="rt">EUROPE</span> <b>France to halve Russian tourist visas</b> &mdash; Barrot announced the 2025&ndash;2027 cut plus stronger Schengen checks. <span class="src">(France24, CONFIRMED)</span></div>
+        <div><span class="rt">EUROPE</span> <b>Serbia: ODIHR observers deploy</b> &mdash; 28 long-term observers began work ahead of the Dec 27 election. <span class="src">(ODIHR, CONFIRMED)</span></div>
+        <div><span class="rt">AFRICA</span> <b>Ethiopia&ndash;Eritrea border fighting</b> &mdash; ACLED reported clashes near Badme, more fighting Saturday. <span class="src">(ACLED, REPORTED)</span></div>
+        <div><span class="rt">SE ASIA</span> <b>Davao region shaken</b> &mdash; M4.2 at 09:03 UTC, M4.9 at 13:06 UTC off Mindanao; no damage. <span class="src">(PHIVOLCS, CONFIRMED)</span></div>
+        <div><span class="rt">SE ASIA</span> <b>Banda Sea M4.7</b> &mdash; 60 km SW of Pulau Wetan, 03:36 UTC, intensity V; no damage. <span class="src">(USGS, CONFIRMED)</span></div>
+        <div><span class="rt">S. ASIA</span> <b>SpiceJet pause takes effect</b> &mdash; scheduled flights suspended Dec 5&ndash;10 amid a cash crunch. <span class="src">(Airline, CONFIRMED)</span></div>
+        <div><span class="rt">LATIN AM.</span> <b>Bogot&aacute; wildfire smoke</b> &mdash; Mosquera/Bosa-boundary fire smoked parts of the capital; masks advised. <span class="src">(Rio Times, REPORTED)</span></div>
+        <div><span class="rt">EUROPE</span> <b>Iceland reach first Women's World Cup</b> &mdash; beat Portugal 3&ndash;1 (5&ndash;2 agg); six others also qualified. <span class="src">(Reuters, CONFIRMED)</span></div>
+        <div><span class="rt">AFRICA</span> <b>Ghana &amp; South Africa advance</b> &mdash; Ghana 7&ndash;0 Papua New Guinea, South Africa 3&ndash;0 Uzbekistan. <span class="src">(Reuters, CONFIRMED)</span></div>
+        <div><span class="rt">N. AMERICA</span> <b>College football title era closes</b> &mdash; Wake Forest 34&ndash;31 Miami; Georgia 34&ndash;17 Texas, final SEC title game. <span class="src">(AP, CONFIRMED)</span></div>
+        <div><span class="rt">S. ASIA</span> <b>Narang elected IOA president</b> &mdash; first Olympic medallist to lead India's Olympic body. <span class="src">(Indian press, CONFIRMED)</span></div>
+      </div>
+    </div>
+
+    <div class="panel" style="background:#1e3a5f;color:#eef2f7;">
+      <h4 style="color:#fbbf24;border-bottom-color:#fbbf24;">WHERE IT HAPPENED</h4>
+      <svg viewBox="0 0 340 196" preserveAspectRatio="xMidYMid meet" style="width:100%;height:128px;display:block;">
+        <rect width="340" height="196" fill="#16304f"/>
+        <g fill="#3d5a80">
+          <path d="M18 38 L66 22 L104 30 L112 52 L92 66 L78 84 L64 78 L52 96 L44 84 L30 62 Z"/>
+          <path d="M78 104 L100 100 L112 122 L104 156 L90 172 L80 140 L74 118 Z"/>
+          <path d="M150 30 L186 22 L200 38 L188 52 L166 54 L152 44 Z"/>
+          <path d="M158 66 L196 60 L214 82 L206 122 L186 142 L168 118 L158 88 Z"/>
+          <path d="M202 26 L268 18 L306 34 L300 62 L272 74 L250 66 L236 84 L222 62 L206 48 Z"/>
+          <path d="M252 92 L272 88 L282 104 L266 116 L252 106 Z"/>
+          <path d="M278 118 L312 112 L322 132 L306 150 L284 140 Z"/>
+          <path d="M238 78 L252 76 L256 92 L244 100 L236 90 Z"/>
+        </g>
+        <g font-size="8" font-weight="bold" text-anchor="middle">
+          <g><circle cx="186" cy="42" r="7" fill="#dc2626"/><text x="186" y="45" fill="#fff">1</text></g>
+          <g><circle cx="238" cy="66" r="7" fill="#dc2626"/><text x="238" y="69" fill="#fff">2</text></g>
+          <g><circle cx="216" cy="60" r="7" fill="#dc2626"/><text x="216" y="63" fill="#fff">3</text></g>
+          <g><circle cx="288" cy="40" r="7" fill="#f59e0b"/><text x="288" y="43" fill="#fff">4</text></g>
+          <g><circle cx="88" cy="104" r="7" fill="#f59e0b"/><text x="88" y="107" fill="#fff">5</text></g>
+          <g><circle cx="274" cy="88" r="7" fill="#f59e0b"/><text x="274" y="91" fill="#fff">6</text></g>
+          <g><circle cx="160" cy="80" r="7" fill="#f59e0b"/><text x="160" y="83" fill="#fff">7</text></g>
+          <g><circle cx="278" cy="62" r="7" fill="#f59e0b"/><text x="278" y="65" fill="#fff">8</text></g>
+          <g><circle cx="188" cy="94" r="7" fill="#f59e0b"/><text x="188" y="97" fill="#fff">9</text></g>
+          <g><circle cx="34" cy="54" r="7" fill="#f59e0b"/><text x="34" y="57" fill="#fff">10</text></g>
+          <g><circle cx="222" cy="72" r="7" fill="#f59e0b"/><text x="222" y="75" fill="#fff">11</text></g>
+          <g><circle cx="282" cy="52" r="7" fill="#f59e0b"/><text x="282" y="55" fill="#fff">12</text></g>
+          <g><circle cx="308" cy="142" r="7" fill="#f59e0b"/><text x="308" y="145" fill="#fff">13</text></g>
+          <g><circle cx="58" cy="66" r="7" fill="#f8fafc"/><text x="58" y="69" fill="#111827">H</text></g>
+        </g>
+      </svg>
+      <div style="font-size:8.2px;line-height:1.4;color:#cbd5e1;">
+        <b style="color:#fca5a5;">1</b> Ukraine &middot; <b style="color:#fca5a5;">2</b> Reko Diq &middot; <b style="color:#fca5a5;">3</b> Hormuz &middot; <b style="color:#fcd34d;">4</b> Tianwen-2 &middot; <b style="color:#fcd34d;">5</b> Venezuela &middot; <b style="color:#fcd34d;">6</b> Philippines &middot; <b style="color:#fcd34d;">7</b> Gambia &middot; <b style="color:#fcd34d;">8</b> Fujian &middot; <b style="color:#fcd34d;">9</b> Nigeria &middot; <b style="color:#fcd34d;">10</b> Vandenberg &middot; <b style="color:#fcd34d;">11</b> Abu Dhabi &middot; <b style="color:#fcd34d;">12</b> Beijing &middot; <b style="color:#fcd34d;">13</b> Australia &middot; <b>H</b> Fort Hood. All 30 stories happened or decisively developed on Sat 5 Dec 2026 (UTC).
+      </div>
+    </div>
+
+    <div class="panel datecheck">
+      <h4>DATE CHECK &mdash; SAT 5 DEC 2026 (UTC)</h4>
+      <div><b>All 30 stories</b> are dated Sat 5 Dec 2026. Earlier-starting events report only their Dec-5 development:</div>
+      <div>&bull; <b>F-16:</b> crash + rescue Fri; Iran's story flip Sat.</div>
+      <div>&bull; <b>Reko Diq:</b> attack began night of 4&ndash;5 Dec; rescue ended Sat night.</div>
+      <div>&bull; <b>Fujian fire:</b> began 15:50 UTC Fri; toll of 26 confirmed Sat.</div>
+      <div>&bull; <b>Nigeria:</b> attacks began Thu; toll raised to 62 Sat.</div>
+      <div>&bull; <b>Waltz:</b> Fri evening US time = 05:33 UTC Sat.</div>
+      <div>&bull; <b>Davao:</b> most-felt M4.5 was 18:53 UTC Fri; Sat: M4.2 + M4.9.</div>
+      <div>&bull; <b>SEC final:</b> kickoff 21:00 UTC Sat, ended ~00:00 UTC Sun.</div>
+      <div>&bull; <b>Excluded as Sunday news:</b> Gambia partial counts, Douglass's 50m final, US condemnation of the water cannon (incident: Sat).</div>
+      <div style="margin-top:4px;border-top:1px solid #d8cfb4;padding-top:3px;">Labels: <b style="color:#166534;">CONFIRMED</b> = wire/official verified &middot; <b style="color:#b45309;">CLAIM</b> = a party's unverified assertion &middot; <b style="color:#6d28d9;">REPORTED</b> = single-source, kept small.</div>
+    </div>
+  </div>
+
+  <!-- timeline -->
+  <div class="timeline">
+    <h4>SATURDAY IN UTC &mdash; THE DAY'S CLOCK</h4>
+    <div class="tl-row">
+      <div class="tl"><div class="t">03:36</div><div class="e">Banda Sea M4.7 quake</div></div>
+      <div class="tl"><div class="t">03:59</div><div class="e">Tianwen-2 samples Kamo&#699;oalewa</div></div>
+      <div class="tl"><div class="t">05:33</div><div class="e">Waltz named press secretary</div></div>
+      <div class="tl"><div class="t">09:03</div><div class="e">Davao M4.2 quake</div></div>
+      <div class="tl"><div class="t">09:59</div><div class="e">Ukraine strikes reported: 12 killed</div></div>
+      <div class="tl"><div class="t">17:00</div><div class="e">Gambia polls close</div></div>
+      <div class="tl"><div class="t">19:17</div><div class="e">Hasan pronounced dead, Fort Hood</div></div>
+      <div class="tl"><div class="t">21:00</div><div class="e">SpaceX NROL-132 liftoff</div></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
